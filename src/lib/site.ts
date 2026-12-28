@@ -186,7 +186,8 @@ export const links = {
 // The intro sets the direction of the whole page: edit it here.
 export const intro = {
   name: "Jett Magnuson",
-  lead: "I build software that acts on its own, and the tools to watch it.",
+  // Earlier lead: "I build software that acts on its own, and the tools to watch it."
+  lead: "I build software that makes decisions in real time, where mistakes are expensive.",
   facts: [
     {
       label: "School",
@@ -194,7 +195,7 @@ export const intro = {
     },
     {
       label: "Interests",
-      text: "Autonomy, defense tech, AI agents, and the systems underneath them.",
+      text: "Autonomy and defense, chips, financial markets and trading, and LLMs.",
     },
     {
       label: "Looking for",
@@ -224,7 +225,7 @@ export const experience: Entry[] = [
 
 export const work: { group: string; entries: Entry[] }[] = [
   {
-    group: "Software that acts on its own",
+    group: "Decisions in real time",
     entries: [
       {
         title: "SRE engine",

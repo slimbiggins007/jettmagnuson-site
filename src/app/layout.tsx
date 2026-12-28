@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Terminal from "@/components/Terminal";
+import { intro } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -8,8 +9,7 @@ export const metadata: Metadata = {
     default: "Jett Magnuson",
     template: "%s · Jett Magnuson",
   },
-  description:
-    "Jett Magnuson builds software that acts on its own, and the tools to watch it.",
+  description: intro.lead,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
