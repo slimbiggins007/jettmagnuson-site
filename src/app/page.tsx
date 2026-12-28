@@ -16,10 +16,7 @@ export default function Home() {
           <div>
             <dt>Now</dt>
             <dd>Building the SRE engine, SRE Hub and fintools-mcp.</dd>
-            <dd>
-              Accepted to Penn Engineering Online, on the direct pathway to its MAS-CS
-              master&apos;s. Classes start January 2027.
-            </dd>
+            <dd>Penn Engineering Online, MAS-CS pathway. Classes start January 2027.</dd>
             <dd>Open to remote engineering roles and internships.</dd>
           </div>
           <div>
