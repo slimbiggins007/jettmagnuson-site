@@ -15,8 +15,8 @@ const steps = [
   { year: "2026", what: "Built the SRE engine, SRE Hub and fintools-mcp" },
   {
     year: "2027",
-    what: "Computer Science Fundamentals graduate certificate, Penn Engineering Online",
-    note: "Starts January 11 with Introduction to Software Development and Introduction to Computer Systems. Passing both at 3.0 or higher moves me into the MAS-CS master's.",
+    what: "Working toward the MAS-CS master's, Penn Engineering Online",
+    note: "Courses start January 11: Introduction to Software Development and Introduction to Computer Systems.",
     next: true,
   },
 ];

@@ -17,8 +17,8 @@ export default function Home() {
             <dt>Now</dt>
             <dd>Building the SRE engine, SRE Hub and fintools-mcp.</dd>
             <dd>
-              Starting Penn Engineering&apos;s online CS Fundamentals graduate
-              certificate in January 2027, on the way to its MAS-CS master&apos;s.
+              Working toward Penn Engineering&apos;s online MAS-CS master&apos;s. Courses
+              start January 2027.
             </dd>
             <dd>Open to remote engineering roles and internships.</dd>
           </div>
