@@ -15,8 +15,8 @@ const steps = [
   { year: "2026", what: "Built the SRE engine, SRE Hub and fintools-mcp" },
   {
     year: "2027",
-    what: "Working toward the MAS-CS master's, Penn Engineering Online",
-    note: "Courses start January 11: Introduction to Software Development and Introduction to Computer Systems.",
+    what: "Penn Engineering Online, on the direct pathway to its MAS-CS master's",
+    note: "Accepted. Classes start January 11: Introduction to Software Development and Introduction to Computer Systems.",
     next: true,
   },
 ];

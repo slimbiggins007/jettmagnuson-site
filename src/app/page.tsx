@@ -17,8 +17,8 @@ export default function Home() {
             <dt>Now</dt>
             <dd>Building the SRE engine, SRE Hub and fintools-mcp.</dd>
             <dd>
-              Working toward Penn Engineering&apos;s online MAS-CS master&apos;s. Courses
-              start January 2027.
+              Accepted to Penn Engineering Online, on the direct pathway to its MAS-CS
+              master&apos;s. Classes start January 2027.
             </dd>
             <dd>Open to remote engineering roles and internships.</dd>
           </div>
