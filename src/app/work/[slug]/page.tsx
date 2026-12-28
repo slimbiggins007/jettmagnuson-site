@@ -13,7 +13,7 @@ export async function generateMetadata(
 ): Promise<Metadata> {
   const { slug } = await props.params;
   const project = projects.find((p) => p.slug === slug);
-  return { title: project?.name };
+  return { title: project?.name ?? "Page not found" };
 }
 
 export default async function ProjectPage(props: PageProps<"/work/[slug]">) {
