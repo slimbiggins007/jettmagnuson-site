@@ -175,6 +175,8 @@ export const nav = [
 ];
 
 export const links = {
+  // Phone-free copy, in public/. Replace the file to update it.
+  resume: "/Jett_Magnuson_Resume.pdf",
   email: "jettmagnuson@gmail.com",
   github: "https://github.com/slimbiggins007",
   linkedin: "https://www.linkedin.com/in/jett-magnuson-a14b55225/",
@@ -264,7 +266,7 @@ export const work: { group: string; entries: Entry[] }[] = [
         date: "2026",
         text: "Adds monitoring to an MCP server with one line of code. It records each tool call's speed, errors and response size, and shows them on a local dashboard.",
         tags: ["Python", "MCP", "FastAPI", "PyPI"],
-        links: [{ label: "PyPI", href: "https://pypi.org/project/mcp-pulse/" }],
+        links: [{ label: "GitHub", href: "https://github.com/slimbiggins007/mcp-pulse" }, { label: "PyPI", href: "https://pypi.org/project/mcp-pulse/" }],
       },
       {
         title: "Upholdr",

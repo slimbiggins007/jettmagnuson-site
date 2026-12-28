@@ -17,6 +17,7 @@ export default function Home() {
           ))}
         </dl>
         <p className={styles.links}>
+          <a href={links.resume}>Resume</a>
           <a href={`mailto:${links.email}`}>Email</a>
           <a href={links.github}>GitHub</a>
           <a href={links.linkedin}>LinkedIn</a>
