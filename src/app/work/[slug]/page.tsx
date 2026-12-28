@@ -61,7 +61,7 @@ export default async function ProjectPage(props: PageProps<"/work/[slug]">) {
 
       <section className={styles.section}>
         <h2 className={styles.label}>{project.shotsLabel}</h2>
-        <Stage shots={project.shots} />
+        <Stage shots={project.shots} swipe />
       </section>
 
       <section className={styles.section}>

@@ -2,9 +2,10 @@ import Image from "next/image";
 import type { Shot } from "@/lib/site";
 import styles from "./Stage.module.css";
 
-export default function Stage({ shots }: { shots: Shot[] }) {
+// `swipe` keeps shots readable on phones: they hold their size and scroll sideways.
+export default function Stage({ shots, swipe }: { shots: Shot[]; swipe?: boolean }) {
   return (
-    <span className={styles.stage}>
+    <span className={swipe ? `${styles.stage} ${styles.swipe}` : styles.stage}>
       {shots.map((s) => (
         <span
           key={s.src}

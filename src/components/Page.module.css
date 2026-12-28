@@ -99,7 +99,6 @@
 
 .list {
   list-style: none;
-  border-top: 1px solid var(--line);
 }
 
 .list li {

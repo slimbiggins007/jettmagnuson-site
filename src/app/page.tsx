@@ -9,14 +9,17 @@ export default function Home() {
       <header className={styles.intro}>
         <h1>I build software that acts on its own, and the tools to watch it.</h1>
         <p>
-          A live options engine, a Mac app that watches it, and an MCP server that
-          gives AI assistants real market data.
+          An options trading engine, a Mac app for watching it, and an MCP server
+          that gives AI assistants real market data.
         </p>
         <dl className={styles.now}>
           <div>
             <dt>Now</dt>
             <dd>Building the SRE engine, SRE Hub and fintools-mcp.</dd>
-            <dd>Applied to CS master&apos;s programs for 2027. Decisions pending.</dd>
+            <dd>
+              Starting Penn Engineering&apos;s online CS Fundamentals graduate
+              certificate in January 2027, on the way to its MAS-CS master&apos;s.
+            </dd>
             <dd>Open to remote engineering roles and internships.</dd>
           </div>
           <div>

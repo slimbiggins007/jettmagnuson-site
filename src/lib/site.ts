@@ -37,10 +37,10 @@ export const projects: Project[] = [
   {
     slug: "sre-engine",
     name: "SRE engine",
-    kind: "Live options engine",
-    summary: "Decides when to trade, and when not to, on my own account.",
+    kind: "Options trading engine",
+    summary: "Decides when to trade, and when not to.",
     overview:
-      "A Python service on a VPS that trades options on my own Public account. Only V3, a regime-aware breakout engine, trades live. The older reversal signals still run, but their orders are switched off.",
+      "A Python service I built to trade options on my own Public account from a VPS. In 2026 it placed real orders through V3, a regime-aware breakout engine. The older reversal signals ran beside it with their orders switched off.",
     sections: [
       {
         label: "How it decides",
@@ -139,16 +139,16 @@ export const projects: Project[] = [
     sections: [
       {
         label: "Install",
-        text: "The public connector is open source and on PyPI.",
+        text: "The public connector is open source and on PyPI. It covers setup and basic quotes.",
         code: "pip install fintools-mcp\nclaude mcp add fintools -- uvx --from fintools-mcp fintools-mcp",
         link: {
-          before: "The full toolset is a paid, proprietary download, sold on",
+          before: "The full toolset is paid and proprietary, sold on",
           label: "Agensi",
           href: "https://www.agensi.io/skills/fintools-trading-desk",
         },
       },
     ],
-    shotsLabel: "How it works",
+    shotsLabel: "How it works (full toolset)",
     stack: "Python, the MCP SDK, yfinance, httpx",
     links: [
       { label: "GitHub", href: "https://github.com/slimbiggins007/fintools-mcp" },

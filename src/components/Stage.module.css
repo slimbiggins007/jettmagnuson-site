@@ -52,4 +52,17 @@
     gap: 10px;
     padding: 20px 12px 16px;
   }
+
+  .swipe {
+    justify-content: safe center;
+    overflow-x: auto;
+  }
+
+  .swipe .shotTall {
+    flex: 0 0 240px;
+  }
+
+  .swipe .shotWide {
+    flex: 0 0 720px;
+  }
 }
