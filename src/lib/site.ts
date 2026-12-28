@@ -166,11 +166,12 @@ export const projects: Project[] = [
 ];
 
 export const nav = [
-  { href: "/work/sre-engine", label: "SRE engine" },
-  { href: "/work/sre-hub", label: "SRE Hub" },
-  { href: "/work/fintools-mcp", label: "fintools-mcp" },
-  { href: "/path", label: "Path" },
-  { href: "/contact", label: "Contact" },
+  { href: "/", label: "Home" },
+  { href: "/#experience", label: "Experience" },
+  { href: "/#projects", label: "Projects" },
+  { href: "/#skills", label: "Skills" },
+  { href: "/#education", label: "Education" },
+  { href: "/learning", label: "Learning" },
 ];
 
 export const links = {
@@ -180,3 +181,159 @@ export const links = {
   x: "https://x.com/SlimBiggins",
   substack: "https://jettmagnuson.substack.com",
 };
+
+// ---- Home page ----
+// The intro sets the direction of the whole page: edit it here.
+export const intro = {
+  name: "Jett Magnuson",
+  lead: "I build software that acts on its own, and the tools to watch it.",
+  facts: [
+    {
+      label: "School",
+      text: "Master's student in computer science (MAS-CS) at the University of Pennsylvania. Classes start January 2027.",
+    },
+    {
+      label: "Interests",
+      text: "Autonomy, defense tech, AI agents, and the systems underneath them.",
+    },
+    {
+      label: "Looking for",
+      text: "Remote engineering roles and internships.",
+    },
+  ],
+};
+
+export type Entry = {
+  title: string;
+  sub?: string;
+  date: string;
+  text: string;
+  tags: string[];
+  links?: { label: string; href: string }[];
+};
+
+export const experience: Entry[] = [
+  {
+    title: "Paralegal & Software Developer",
+    sub: "Sterbick & Associates, Tacoma, WA",
+    date: "Mar 2023 – Jun 2026",
+    text: "Hired as a paralegal, and the job grew into building the office's software. I built Olimar, its CRM dashboard, and Python automation that reconciled its financial data and replaced manual entry.",
+    tags: ["Python", "FastAPI", "SQLite", "REST APIs", "Data reconciliation"],
+  },
+];
+
+export const work: { group: string; entries: Entry[] }[] = [
+  {
+    group: "Software that acts on its own",
+    entries: [
+      {
+        title: "SRE engine",
+        date: "2025 – 2026",
+        text: "An options trading engine that placed real orders on my own account. Every trade had to pass a chain of checks, and any one of them could stop it. New behavior ran in shadow mode first.",
+        tags: ["Python", "asyncio", "SQLite", "Brokerage API"],
+        links: [
+          { label: "How it works", href: "/work/sre-engine" },
+          { label: "What shadow mode caught", href: writing.href },
+        ],
+      },
+      {
+        title: "SRE Hub",
+        date: "2026",
+        text: "A Mac menu-bar app for watching the engine. It labels stale data instead of showing it as current, and it never places an order.",
+        tags: ["Swift", "SwiftUI", "macOS"],
+        links: [{ label: "Screenshot and details", href: "/work/sre-hub" }],
+      },
+    ],
+  },
+  {
+    group: "Tools for AI agents",
+    entries: [
+      {
+        title: "fintools-mcp",
+        date: "2026",
+        text: "Gives AI assistants real stock quotes instead of invented ones. The public connector is open source and read-only. A separate paid version adds the full toolset.",
+        tags: ["Python", "MCP", "PyPI"],
+        links: [
+          { label: "Details", href: "/work/fintools-mcp" },
+          { label: "GitHub", href: "https://github.com/slimbiggins007/fintools-mcp" },
+          { label: "PyPI", href: "https://pypi.org/project/fintools-mcp/" },
+        ],
+      },
+      {
+        title: "mcp-pulse",
+        date: "2026",
+        text: "Adds monitoring to an MCP server with one line of code. It records each tool call's speed, errors and response size, and shows them on a local dashboard.",
+        tags: ["Python", "MCP", "FastAPI", "PyPI"],
+        links: [{ label: "PyPI", href: "https://pypi.org/project/mcp-pulse/" }],
+      },
+      {
+        title: "Upholdr",
+        date: "2026",
+        text: "A library that decides which agent actions run on their own, wait for a person or are only logged, and keeps a tamper-evident record.",
+        tags: ["Python", "pytest", "GitHub Actions", "PyPI"],
+        links: [
+          { label: "GitHub", href: "https://github.com/slimbiggins007/upholdr" },
+          { label: "PyPI", href: "https://pypi.org/project/upholdr/" },
+        ],
+      },
+    ],
+  },
+];
+
+export const skills = [
+  { label: "Languages", items: ["Python", "SQL"] },
+  {
+    label: "AI and backend",
+    items: ["MCP servers", "Claude API", "Tool design", "FastAPI", "REST APIs", "Data reconciliation"],
+  },
+  {
+    label: "Workflow",
+    items: ["Git", "GitHub", "pytest", "PyPI releases", "Claude Code", "Codex"],
+  },
+  { label: "With AI assistance", items: ["Swift", "TypeScript", "Next.js", "Streamlit"] },
+  { label: "In class from January", items: ["Java", "C"] },
+];
+
+export const education = [
+  {
+    title: "MAS-CS, master's in computer science",
+    sub: "University of Pennsylvania, Penn Engineering Online",
+    date: "Starts Jan 2027",
+    text: "First classes: Introduction to Software Development and Introduction to Computer Systems.",
+  },
+  {
+    title: "Foundations of Python Programming",
+    sub: "University of Washington, one online course",
+    date: "2025",
+  },
+  {
+    title: "BA in Law and Policy, minor in Human Rights",
+    sub: "University of Washington",
+    date: "2022",
+  },
+  { title: "Associate in Arts", sub: "Tacoma Community College", date: "2020" },
+];
+
+// ---- Learning page ----
+// Add a course by adding an entry. Add notes to it as they get written:
+//   notes: [{ label: "How a stack frame works", href: "/learning/stack-frames" }]
+export const learning: {
+  title: string;
+  sub: string;
+  date: string;
+  text: string;
+  notes?: { label: string; href: string }[];
+}[] = [
+  {
+    title: "Introduction to Software Development",
+    sub: "MAS-CS, University of Pennsylvania",
+    date: "Starts Jan 2027",
+    text: "Writing and testing programs in Python and Java.",
+  },
+  {
+    title: "Introduction to Computer Systems",
+    sub: "MAS-CS, University of Pennsylvania",
+    date: "Starts Jan 2027",
+    text: "How a computer works underneath the code, up through C.",
+  },
+];

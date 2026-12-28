@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import Sidebar from "@/components/Sidebar";
+import Header from "@/components/Header";
+import Terminal from "@/components/Terminal";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -16,9 +17,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en">
       <body>
         <div className="shell">
-          <Sidebar />
-          <main className="main">{children}</main>
+          <Header />
+          <main>{children}</main>
         </div>
+        <Terminal />
       </body>
     </html>
   );

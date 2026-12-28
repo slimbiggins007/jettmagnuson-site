@@ -46,6 +46,7 @@ function describe(anchor: HTMLAnchorElement): string | null {
   if (raw.startsWith("mailto:")) return `opening mail to ${raw.slice(7)}`;
   const url = new URL(anchor.href, window.location.href);
   if (url.origin === window.location.origin) {
+    if (url.hash) return `jumping to ${url.hash}`;
     if (url.pathname === window.location.pathname) return null;
     return `navigating to ${url.pathname}`;
   }

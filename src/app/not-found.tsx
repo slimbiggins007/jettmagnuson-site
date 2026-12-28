@@ -11,7 +11,7 @@ export default function NotFound() {
       <p className={styles.kind}>404</p>
       <section className={styles.section}>
         <p className={styles.body}>
-          Nothing lives at this address. <Link href="/">Back to the index</Link>.
+          Nothing lives at this address. <Link href="/">Back to the home page</Link>.
         </p>
       </section>
     </article>

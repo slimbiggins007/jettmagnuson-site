@@ -1,10 +1,12 @@
+/* Sits in the empty left margin, so it only shows when there is one. */
 .term {
-  margin-top: auto;
-  height: 34vh;
-  min-height: 160px;
-  display: flex;
+  position: fixed;
+  left: 24px;
+  bottom: 20px;
+  width: min(280px, calc((100vw - var(--col)) / 2 - 56px));
+  height: 200px;
+  display: none;
   flex-direction: column;
-  padding-bottom: 20px;
 }
 
 .log {
@@ -39,17 +41,8 @@
   color: var(--accent);
 }
 
-@media (max-width: 820px) {
+@media (min-width: 1240px) {
   .term {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 10;
-    height: 76px;
-    min-height: 0;
-    padding: 8px 20px 10px;
-    background: var(--panel);
-    border-top: 1px solid var(--line);
+    display: flex;
   }
 }
