@@ -196,7 +196,7 @@ export const intro = {
     },
     {
       label: "Interests",
-      text: "Autonomy and defense, chips, financial markets and trading, and LLMs.",
+      text: "AI, autonomy and defense, chips, and financial markets and trading.",
     },
     {
       label: "Looking for",
@@ -231,7 +231,7 @@ export const work: { group: string; entries: Entry[] }[] = [
       {
         title: "SRE engine",
         date: "2025 – 2026",
-        text: "An options trading engine that placed real orders on my own account. Every trade had to pass a chain of checks, and any one of them could stop it. New behavior ran in shadow mode first.",
+        text: "An options trading engine that placed real orders on my own account. Every order had to clear a chain of checks, and any one of them could stop it. New behavior ran in shadow mode first, and a reconciler kept its database matched to the broker.",
         tags: ["Python", "asyncio", "SQLite", "Brokerage API"],
         links: [
           { label: "How it works", href: "/work/sre-engine" },
@@ -241,7 +241,7 @@ export const work: { group: string; entries: Entry[] }[] = [
       {
         title: "SRE Hub",
         date: "2026",
-        text: "A Mac menu-bar app for watching the engine. It labels stale data instead of showing it as current, and it never places an order.",
+        text: "A Mac menu-bar app for monitoring the engine. It labels stale or disconnected data instead of showing it as current, and it never places an order.",
         tags: ["Swift", "SwiftUI", "macOS"],
         links: [{ label: "Screenshot and details", href: "/work/sre-hub" }],
       },
@@ -301,7 +301,7 @@ export const education = [
     title: "MAS-CS, master's in computer science",
     sub: "University of Pennsylvania, Penn Engineering Online",
     date: "Starts Jan 2027",
-    text: "First classes: Introduction to Software Development and Introduction to Computer Systems.",
+    text: "Planned concentration: Software Systems. First classes: Introduction to Software Development and Introduction to Computer Systems.",
   },
   {
     title: "Foundations of Python Programming",
